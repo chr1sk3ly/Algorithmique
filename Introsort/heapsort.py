@@ -6,15 +6,15 @@ def heapsort(T : list[int]) -> list[int] :
     for e in T :
         T_tas.ajout_au_tas(e)
 
-    T_tas.print()
+    #T_tas.print()
 
     # Etape 2 : ceuillette de racine + remonter
 
     T_sorted = []
     while T_tas.tas :
         T_sorted.append(T_tas.cueillir_racine())
-        print("#"*2**len(T_tas.tas))
-        T_tas.print()
+        #print("#"*len(T_tas.tas))
+        #T_tas.print()
 
     return T_sorted
 
